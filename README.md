@@ -1,7 +1,7 @@
 # Laravel AdminLTE Skeleton
 
 > [!NOTE]
-> This is an older personal project, shared publicly as-is and free for anyone to use or learn from. It is no longer updated or maintained, and it does not reflect my current skills or the standard of my professional work, so please do not use it to evaluate me.
+> This is an older project, shared publicly as-is and free for anyone to use or learn from. It is no longer updated or maintained, and it does not reflect my current skills or the standard of my professional work, so please do not use it to evaluate me.
 
 A starting point for Laravel admin panels built on the AdminLTE theme. It provides authentication, users and roles, settings, backups and an installation wizard, so a new project can start from a working panel.
 
